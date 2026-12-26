@@ -1,0 +1,214 @@
+what is Thread in Java?
+
+
+why we need Thread?
+when we want to perform multiple tasks independently
+
+
+why independently?
+
+
+
+how to create Threads in Java?
+1) extending Thread class
+2) implements Runnable interface
+
+
+what is synchronization?
+it is a locking mechanism which make sure only thread will run code block at the given moment
+
+
+
+Empty or Marker interface?
+an interface which does not contains any methods is called as Empty or Marker interface
+
+Inter thread communication
+1) deadlock
+2) producer consumer problem
+
+
+interface ParentInterface {
+    int add(int a, int b);
+}
+
+class Parent {
+
+    int add(int a,int b){
+        int result = a + b + 100;
+    }
+}
+
+class Child1 extends Parent{
+     int add(int a,int b){
+            int result = a + b;
+        }
+}
+
+class Child2 extends Parent {
+     int add(int a,int b){
+                int result = a + b;
+            }
+}
+
+class Child3  extends Parent{
+     int add(int a,int b){
+                int result = a + b;
+            }
+}
+
+A => Atomicity
+C => Consistency
+I => Isolation
+D => Durability
+
+Counter is 0 Currently executing thread Thread2
+Counter is 1 Currently executing thread Thread2
+Counter is 0 Currently executing thread Thread1
+Counter is 2 Currently executing thread Thread2
+Counter is 1 Currently executing thread Thread1
+Counter is 2 Currently executing thread Thread1
+
+Counter is 0 Currently executing thread Thread1
+Counter is 1 Currently executing thread Thread1
+Counter is 2 Currently executing thread Thread1
+Counter is 0 Currently executing thread Thread2
+Counter is 1 Currently executing thread Thread2
+Counter is 2 Currently executing thread Thread2
+
+Counter is 0 Currently executing thread Thread2
+Counter is 0 Currently executing thread Thread1
+Counter is 1 Currently executing thread Thread1
+Counter is 1 Currently executing thread Thread2
+Counter is 2 Currently executing thread Thread1
+Counter is 2 Currently executing thread Thread2
+
+Counter is 0 Currently executing thread Thread2
+Counter is 1 Currently executing thread Thread2
+Counter is 0 Currently executing thread Thread1
+Counter is 1 Currently executing thread Thread1
+Counter is 2 Currently executing thread Thread1
+Counter is 2 Currently executing thread Thread2
+
+
+
+
+Producer produced-0
+Producer produced-1
+Producer produced-2
+Consumer consumed-0
+Consumer consumed-1
+Consumer consumed-2
+List is empty, consumer is waiting...
+Producer produced-3
+Producer produced-4
+Producer produced-5
+List is full, producer is waiting...
+Consumer consumed-3
+Consumer consumed-4
+Producer produced-6
+Producer produced-7
+List is full, producer is waiting...
+Consumer consumed-5
+Consumer consumed-6
+Consumer consumed-7
+List is empty, consumer is waiting...
+Producer produced-8
+Producer produced-9
+Producer produced-10
+List is full, producer is waiting...
+Consumer consumed-8
+Consumer consumed-9
+
+
+
+Producer produced-0
+Producer produced-1
+Producer produced-2
+List is full, producer is waiting...
+Consumer consumed-0
+Consumer consumed-1
+Consumer consumed-2
+List is empty, consumer is waiting...
+Producer produced-3
+Producer produced-4
+Producer produced-5
+List is full, producer is waiting...
+Consumer consumed-3
+Consumer consumed-4
+Consumer consumed-5
+List is empty, consumer is waiting...
+Producer produced-6
+Producer produced-7
+Producer produced-8
+List is full, producer is waiting...
+Consumer consumed-6
+Consumer consumed-7
+Consumer consumed-8
+List is empty, consumer is waiting...
+Producer produced-9
+Producer produced-10
+
+
+
+Producer produced-0
+Producer produced-1
+Producer produced-2
+Consumer consumed-0
+Consumer consumed-1
+Consumer consumed-2
+List is empty, consumer is waiting...
+Producer produced-3
+Consumer consumed-3
+List is empty, consumer is waiting...
+Producer produced-4
+Producer produced-5
+Producer produced-6
+List is full, producer is waiting...
+Consumer consumed-4
+Consumer consumed-5
+Consumer consumed-6
+List is empty, consumer is waiting...
+Producer produced-7
+Producer produced-8
+Producer produced-9
+List is full, producer is waiting...
+Consumer consumed-7
+Consumer consumed-8
+Consumer consumed-9
+List is empty, consumer is waiting...
+Producer produced-10
+Producer produced-11
+Consumer consumed-10
+Consumer consumed-11
+Producer produced-12
+
+
+Producer produced-0
+Producer produced-1
+Producer produced-2
+List is full, producer is waiting...
+Consumer consumed-0
+Consumer consumed-1
+Producer produced-3
+Producer produced-4
+List is full, producer is waiting...
+Consumer consumed-2
+Consumer consumed-3
+Consumer consumed-4
+List is empty, consumer is waiting...
+Producer produced-5
+Producer produced-6
+Producer produced-7
+List is full, producer is waiting...
+Consumer consumed-5
+Consumer consumed-6
+Consumer consumed-7
+List is empty, consumer is waiting...
+Producer produced-8
+Producer produced-9
+Producer produced-10
+List is full, producer is waiting...
+Consumer consumed-8
+
+
+

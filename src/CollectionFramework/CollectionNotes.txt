@@ -1,0 +1,101 @@
+what is framework?
+=> has in built class/interfaces or functionality
+=> provides structure
+=>
+
+
+if we start developing those interfaces/classes
+1) it will increase development
+2) security issue
+3) maintenance
+4)
+
+angular vs react?
+framework vs library
+
+
+what is collection framework?
+=>
+
+
+collection vs array
+=> collection size is dynamic and array size is static
+=> collection supports homogenous and hetero genus and array supports only homogenous
+=> contains in built classes/interfaces
+=> collection deals with only Objects but we can use primitive data types in Array
+
+
+
+Wrapper classes in Java?
+convert primitive data type values into Object
+
+list of Wrapper classes.
+
+collection hierarchy
+
+List
+Internal working of AL and LL
+=> allows duplicate elements
+=> maintains insertion order
+=> allows multiple null values
+=> we can store/retrieve elements based on index
+
+
+
+Set
+=> allows only unique elements
+=> does not maintain insertion order
+=> allows single null value
+
+Set vs List
+
+
+
+Iterators
+
+
+Generics
+
+Comparable vs Comparator
+
+
+
+Map
+
+equals and hashCode
+
+internal working of HashMap
+
+
+CHM
+
+
+
+List contains 100000 elements
+
+if list contains elements, loop over it
+
+if(null != list && list.size() > 50){
+    do looping
+}
+
+if(null != list && !list.isEmpty()){
+    do looping
+}
+
+list.size();     //1000
+list.isEmpty()   //false
+
+
+what are generics in Java?
+=> compile-time type checking
+
+
+
+
+why we need them?
+
+
+type casting
+
+
